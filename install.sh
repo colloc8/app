@@ -4,7 +4,7 @@ set -euo pipefail
 APP_NAME="colloc8"
 VERSION="1.0.0"
 TARBALL="${APP_NAME}-${VERSION}-linux-x86_64.tar.gz"
-BASE_URL="https://github.com/colloc8/app/releases/download/v1.0.0"
+BASE_URL="https://github.com/colloc8/app/blob/main/colloc8-1.0.0-linux-x86_64.tar.gz"
 INSTALL_DIR="$HOME/.local/share/$APP_NAME"
 BIN_LINK="$HOME/.local/bin/$APP_NAME"
 DESKTOP_FILE="$HOME/.local/share/applications/${APP_NAME}.desktop"
